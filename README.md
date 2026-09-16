@@ -13,11 +13,11 @@ sin pisar lo que el usuario ya tenía configurado.
 
 | Panel en el Quick Access Menu | Selector de juegos |
 | --- | --- |
-| ![Panel del plugin en el menú de acceso rápido](docs/qam-panel.png) | ![Modal selector con cards de los juegos instalados](docs/game-picker.png) |
+| ![Panel del plugin en el menú de acceso rápido](docs/qam-panel.jpg) | ![Modal selector con cards de los juegos instalados](docs/game-picker.jpg) |
 
 El comando queda inyectado en las propiedades del juego, como si lo hubieras escrito a mano:
 
-![Opciones de lanzamiento resultantes en las propiedades del juego](docs/launch-options-result.png)
+![Opciones de lanzamiento resultantes en las propiedades del juego](docs/launch-options-result.jpg)
 
 ## Características
 

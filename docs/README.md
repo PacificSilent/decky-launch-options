@@ -1,7 +1,7 @@
 # Screenshots
 
-Sube aquí las capturas que referencia el README principal, con estos nombres exactos:
+Capturas que referencia el README principal:
 
-- `qam-panel.png` — panel del plugin en el Quick Access Menu
-- `game-picker.png` — modal "Select games" con las cards
-- `launch-options-result.png` — propiedades del juego con el comando inyectado
+- `qam-panel.jpg` — panel del plugin en el Quick Access Menu
+- `game-picker.jpg` — modal "Select games" con las cards
+- `launch-options-result.jpg` — propiedades del juego con el comando inyectado
